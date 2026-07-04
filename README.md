@@ -1,7 +1,5 @@
 # Xarala — Test technique Full-Stack
 
-Dossier : `NomPrenom_Xarala_Test_FullStack`
-
 Ce dépôt couvre :
 
 - **Partie A** (obligatoire) : webhook de paiement fiable
